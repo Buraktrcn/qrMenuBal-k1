@@ -1,0 +1,32 @@
+Sen uzman bir Frontend Geliştirici ve UI/UX Tasarımcısın. React, Vite ve Tailwind CSS kullanarak modern, tamamen mobil odaklı (mobile-first) bir QR restoran menüsü uygulaması oluşturmanı istiyorum.
+
+**Proje Konsepti:**
+Okyanus ve deniz temalı, nezih bir balık restoranı. 
+- Restoran Adı: "Derin Mavi Balıkçısı"
+- Renk Paleti: Okyanus mavisi tonları (Derin Lacivert, Turkuaz, Su Yeşili) ve arka planlar için göz yormayan inci beyazı/krem tonları.
+- Tasarım Dili: Ferah, dalga hissiyatı veren yumuşak hatlar (rounded-xl vs.), zarif tipografi ve iştah açıcı bir görünüm.
+
+**Teknik Mimari (Statik Yapı):**
+Herhangi bir backend veya veritabanı kullanılmayacak. Tüm menü verilerini uygulamanın içinde `src/data/menuData.js` adında ayrı bir dosyada modüler bir array/JSON formatında oluştur. Böylece ileride fiyatları veya ürünleri değiştirmek sadece bu dosyayı güncellemek kadar kolay olmalı.
+
+**Uygulama İskeleti ve Özellikler:**
+
+1.  **Hero (Karşılama) Bölümü:**
+    - Sayfanın en üstünde restoranın adı ve "Denizden sofranıza taptaze lezzetler" gibi kısa bir slogan.
+    - Arka planda okyanusu andıran şık bir CSS gradient veya dalga efekti.
+
+2.  **Sabit Kategori Navigasyonu (Sticky Navbar):**
+    - Hero bölümünün hemen altında yatay olarak kaydırılabilen (horizontal scroll) kategori butonları: "Soğuk Mezeler", "Ara Sıcaklar", "Ana Yemekler", "Tatlılar", "İçecekler".
+    - Kullanıcı sayfayı aşağı kaydırdığında bu kategori çubuğu ekranın üstüne yapışmalı (sticky top-0) ve arka planı blur (backdrop-blur) olmalı.
+
+3.  **Menü Listesi (Kart Tasarımları):**
+    - Ürünler kategorilerine göre gruplandırılmış şekilde listelenmeli.
+    - Her ürün kartı şunları içermeli: Ürün Adı, Açıklama (küçük ve gri fontla, örn: "Süzme yoğurt, sarımsak ve dereotu ile"), Fiyat (₺ simgesiyle, belirgin).
+    - İkonlar için `lucide-react` kütüphanesini kullan.
+
+4.  **Vurgulu "Günün Balığı" Kartı:**
+    - "Ana Yemekler" kategorisinin en başında, tasarım olarak diğerlerinden ayrışan (örneğin etrafında hafif turkuaz bir parlama/glow efekti olan veya kenarlığı farklı olan) bir "Günün Balığı" kartı tasarımı ekle.
+
+Lütfen `menuData.js` içine bol çeşitli, gerçekçi bir balık restoranı menüsü verisi ekle (Levrek Marin, Karides Güveç, Kalamar Tava, Lagos Şiş vb.). 
+
+Tüm dosyaları (App.jsx, menuData.js, Tailwind konfigürasyonu vb.) eksiksiz oluştur ve projeyi çalışır duruma getir.
